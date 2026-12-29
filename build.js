@@ -94,7 +94,6 @@ const page = (app) => {
       <h2>じょうほう</h2>
       <dl class="info">
         <div><dt>おと</dt><dd>${app.sound ? "あり（ゲームの中で消せます）" : "なし"}</dd></div>
-        <div><dt>ねだん</dt><dd>無料</dd></div>
         <div><dt>あそべるもの</dt><dd>スマホ・タブレット・パソコンのブラウザ</dd></div>
         <div><dt>公開日</dt><dd>${app.date.replace(/-0?/g, "/")}</dd></div>
       </dl>
