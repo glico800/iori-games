@@ -27,8 +27,6 @@ const otherItem = (app) => `
 const shot = (app, n) =>
   `<li><img src="../images/${app.slug}/${n}.jpg" alt="「${esc(app.name)}」の画面 ${n}" width="780" height="1440"${n > 2 ? ' loading="lazy"' : ""}></li>`;
 
-const footer = fs.readFileSync("index.html", "utf8").match(/<footer[\s\S]*?<\/footer>/)[0];
-
 const page = (app) => {
   const url = `${SITE}${app.slug}/`;
   const others = apps.filter((a) => a !== app);
@@ -106,8 +104,6 @@ const page = (app) => {
       <p class="all"><a href="../">ぜんぶのゲームを見る</a></p>
     </section>
   </main>
-
-  ${footer}
 
   <script src="../share.js"></script>
 </body>
