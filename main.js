@@ -46,6 +46,8 @@
 
     const actions = el("div", "card-actions");
     const play = link(assets, "play play-small");
+    play.target = "_blank"; // ゲームは別タブで開く（もとのページに戻りやすいように）
+    play.rel = "noopener";
     play.textContent = "あそぶ";
     play.setAttribute("aria-label", `${app.name}であそぶ`);
     const more = link(detail, "more");

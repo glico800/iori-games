@@ -67,7 +67,7 @@ const page = (app) => {
         <p class="tagline">${esc(app.tagline)}</p>
       </div>
       <div class="actions">
-        <a class="play" href="${gameUrl(app)}">あそぶ</a>
+        <a class="play" href="${gameUrl(app)}" target="_blank" rel="noopener">あそぶ</a>
         <button id="share" class="share" type="button" data-title="${esc(app.name)}" data-text="${esc(app.tagline)}">シェア</button>
       </div>
       <p id="share-note" class="share-note" aria-live="polite"></p>
