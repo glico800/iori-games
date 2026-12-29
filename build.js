@@ -94,7 +94,7 @@ const page = (app) => {
       <dl class="info">
         <div><dt>おと</dt><dd>${app.sound ? "あり（ゲームの中で消せます）" : "なし"}</dd></div>
         <div><dt>あそべるもの</dt><dd>スマホ・タブレット・パソコンのブラウザ</dd></div>
-        <div><dt>公開日</dt><dd>${app.date.replace(/-0?/g, "/")}</dd></div>
+        ${app.by ? `<div><dt>つくった人</dt><dd>${esc(app.by)}</dd></div>\n        ` : ""}<div><dt>公開日</dt><dd>${app.date.replace(/-0?/g, "/")}</dd></div>
       </dl>
     </section>
 

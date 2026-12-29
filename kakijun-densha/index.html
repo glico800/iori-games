@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- このファイルは build.js が作ったもの。直すときは apps.js か build.js を編集してください -->
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>書き順でんしゃ | いおりゲームズ</title>
+  <meta name="description" content="ひらがなの書き順を覚えるゲーム。正しい順番で書くと線路がつながって、でんしゃが走ります。駅に着くたびに、どうぶつが乗ってきます。">
+  <link rel="canonical" href="https://glico800.github.io/iori-games/kakijun-densha/">
+
+  <!-- SNSでシェアしたときのカード -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="いおりゲームズ">
+  <meta property="og:title" content="書き順でんしゃ">
+  <meta property="og:description" content="ひらがなの書き順を覚えるゲーム。正しい順番で書くと線路がつながって、でんしゃが走ります。駅に着くたびに、どうぶつが乗ってきます。">
+  <meta property="og:url" content="https://glico800.github.io/iori-games/kakijun-densha/">
+  <meta property="og:image" content="https://glico800.github.io/iori-kakijun-densha/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="https://glico800.github.io/iori-kakijun-densha/icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&amp;display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav class="site-nav"><a href="../">いおりゲームズ</a></nav>
+
+  <main class="detail">
+    <header class="app-head">
+      <img class="icon" src="https://glico800.github.io/iori-kakijun-densha/icon.png" alt="" width="128" height="128">
+      <div>
+        <h1>書き順でんしゃ</h1>
+        <p class="tagline">指で書くと、線路ができて でんしゃが走る！</p>
+      </div>
+      <div class="actions">
+        <a class="play" href="https://glico800.github.io/iori-kakijun-densha/">あそぶ</a>
+        <button id="share" class="share" type="button" data-title="書き順でんしゃ" data-text="指で書くと、線路ができて でんしゃが走る！">シェア</button>
+      </div>
+      <p id="share-note" class="share-note" aria-live="polite"></p>
+    </header>
+
+    <ul class="shots" tabindex="0" aria-label="ゲームの画面">
+      <li><img src="../images/kakijun-densha/1.jpg" alt="「書き順でんしゃ」の画面 1" width="780" height="1440"></li>
+      <li><img src="../images/kakijun-densha/2.jpg" alt="「書き順でんしゃ」の画面 2" width="780" height="1440"></li>
+      <li><img src="../images/kakijun-densha/3.jpg" alt="「書き順でんしゃ」の画面 3" width="780" height="1440" loading="lazy"></li>
+      <li><img src="../images/kakijun-densha/4.jpg" alt="「書き順でんしゃ」の画面 4" width="780" height="1440" loading="lazy"></li>
+    </ul>
+
+    <section>
+      <h2>どんなゲーム？</h2>
+      <p>ひらがなの書き順を覚えるゲーム。正しい順番で書くと線路がつながって、でんしゃが走ります。駅に着くたびに、どうぶつが乗ってきます。</p>
+    </section>
+
+    <section>
+      <h2>あそびかた</h2>
+      <ul class="howto">
+        <li>「出発！」で、次の駅の練習が始まる</li>
+        <li>書き順を間違えたら、その一筆だけ書き直せる</li>
+        <li>苦手な字は、ヒントつきで何度も練習できる</li>
+        <li>全部の駅に着いたら、新しい景色の2周目へ</li>
+        <li>60秒チャレンジで、何文字書けるか挑戦</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>じょうほう</h2>
+      <dl class="info">
+        <div><dt>おと</dt><dd>あり（ゲームの中で消せます）</dd></div>
+        <div><dt>あそべるもの</dt><dd>スマホ・タブレット・パソコンのブラウザ</dd></div>
+        <div><dt>つくった人</dt><dd>いおり・glico（共作）</dd></div>
+        <div><dt>公開日</dt><dd>2026/12/29</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>ほかのゲーム</h2>
+      <ul class="others">
+        <li>
+          <a class="other" href="../fueru-ball/">
+            <img class="icon" src="https://glico800.github.io/iori-fueru-ball/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>ふえる ボール</strong>かべに あたると、ボールが ふえる！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../ushi-renda/">
+            <img class="icon" src="https://glico800.github.io/iori-ushi-renda/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>うし れんだ</strong>れんだすると、うしが どんどん はやくなる！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../henteko-senpuki/">
+            <img class="icon" src="https://glico800.github.io/iori-henteko-senpuki/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>へんてこ扇風機</strong>スイッチを おすと、天気が へんてこに！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../horihori-scoop/">
+            <img class="icon" src="https://glico800.github.io/iori-horihori-scoop/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>ホリホリスコップサメギャーゲーム</strong>ほって、とんで、サメが「ハロー」！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../ringo-otoshi/">
+            <img class="icon" src="https://glico800.github.io/iori-ringo-otoshi/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>リンゴ落としゲーム</strong>リンゴを ピッと 落とすと、ウサギが はこぶよ</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../unchi-buriburi/">
+            <img class="icon" src="https://glico800.github.io/iori-unchi-buriburi/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>うんちブリブリゲーム</strong>ブリブリッ！「ハロー！」「ギャー！」ジャーーー</span>
+          </a>
+        </li>
+      </ul>
+      <p class="all"><a href="../">ぜんぶのゲームを見る</a></p>
+    </section>
+  </main>
+
+  <script src="../share.js"></script>
+</body>
+</html>
