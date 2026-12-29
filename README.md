@@ -1,6 +1,6 @@
 # いおりゲームズ
 
-いおりが考えたゲームのまとめサイト。作ったのは [@glico800](https://github.com/glico800)。
+いおりが作ったゲームのまとめサイト。
 
 https://glico800.github.io/iori-games/
 
