@@ -37,6 +37,7 @@ const page = (app) => {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
   <title>${esc(app.name)} | いおりゲームズ</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${url}">
