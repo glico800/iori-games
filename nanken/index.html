@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- このファイルは build.js が作ったもの。直すときは apps.js か build.js を編集してください -->
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>何県かな？ | いおりゲームズ</title>
+  <meta name="description" content="何県かをあてるクイズと、日本地図のパズルで遊ぶゲーム。正解した県は、地図に色がついて集まっていきます。">
+  <link rel="canonical" href="https://glico800.github.io/iori-games/nanken/">
+
+  <!-- SNSでシェアしたときのカード -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="いおりゲームズ">
+  <meta property="og:title" content="何県かな？">
+  <meta property="og:description" content="何県かをあてるクイズと、日本地図のパズルで遊ぶゲーム。正解した県は、地図に色がついて集まっていきます。">
+  <meta property="og:url" content="https://glico800.github.io/iori-games/nanken/">
+  <meta property="og:image" content="https://glico800.github.io/iori-nanken/ogp.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="https://glico800.github.io/iori-nanken/icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&amp;display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav class="site-nav"><a href="../">いおりゲームズ</a></nav>
+
+  <main class="detail">
+    <header class="app-head">
+      <img class="icon" src="https://glico800.github.io/iori-nanken/icon.png" alt="" width="128" height="128">
+      <div>
+        <h1>何県かな？</h1>
+        <p class="tagline">クイズとパズルで、47都道府県を集めよう！</p>
+      </div>
+      <div class="actions">
+        <a class="play" href="https://glico800.github.io/iori-nanken/">あそぶ</a>
+        <button id="share" class="share" type="button" data-title="何県かな？" data-text="クイズとパズルで、47都道府県を集めよう！">シェア</button>
+      </div>
+      <p id="share-note" class="share-note" aria-live="polite"></p>
+    </header>
+
+    <ul class="shots" tabindex="0" aria-label="ゲームの画面">
+      <li><img src="../images/nanken/1.jpg" alt="「何県かな？」の画面 1" width="780" height="1440"></li>
+      <li><img src="../images/nanken/2.jpg" alt="「何県かな？」の画面 2" width="780" height="1440"></li>
+      <li><img src="../images/nanken/3.jpg" alt="「何県かな？」の画面 3" width="780" height="1440" loading="lazy"></li>
+      <li><img src="../images/nanken/4.jpg" alt="「何県かな？」の画面 4" width="780" height="1440" loading="lazy"></li>
+    </ul>
+
+    <section>
+      <h2>どんなゲーム？</h2>
+      <p>何県かをあてるクイズと、日本地図のパズルで遊ぶゲーム。正解した県は、地図に色がついて集まっていきます。</p>
+    </section>
+
+    <section>
+      <h2>あそびかた</h2>
+      <ul class="howto">
+        <li>「クイズ」か「パズル」をえらぶ。どちらも10レベル</li>
+        <li>クイズは1回5問。4問正解でクリア</li>
+        <li>パズルは、県のピースを正しい場所に動かす</li>
+        <li>集めた県をさわると、有名なものと豆知識が見られる</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>じょうほう</h2>
+      <dl class="info">
+        <div><dt>おと</dt><dd>あり（ゲームの中で消せます）</dd></div>
+        <div><dt>あそべるもの</dt><dd>スマホ・タブレット・パソコンのブラウザ</dd></div>
+        <div><dt>公開日</dt><dd>2026/12/29</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>ほかのゲーム</h2>
+      <ul class="others">
+        <li>
+          <a class="other" href="../fueru-ball/">
+            <img class="icon" src="https://glico800.github.io/iori-fueru-ball/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>ふえる ボール</strong>かべに あたると、ボールが ふえる！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../ushi-renda/">
+            <img class="icon" src="https://glico800.github.io/iori-ushi-renda/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>うし れんだ</strong>れんだすると、うしが どんどん はやくなる！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../henteko-senpuki/">
+            <img class="icon" src="https://glico800.github.io/iori-henteko-senpuki/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>へんてこ扇風機</strong>スイッチを おすと、天気が へんてこに！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../horihori-scoop/">
+            <img class="icon" src="https://glico800.github.io/iori-horihori-scoop/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>ホリホリスコップサメギャーゲーム</strong>ほって、とんで、サメが「ハロー」！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../ringo-otoshi/">
+            <img class="icon" src="https://glico800.github.io/iori-ringo-otoshi/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>リンゴ落としゲーム</strong>リンゴを ピッと 落とすと、ウサギが はこぶよ</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../unchi-buriburi/">
+            <img class="icon" src="https://glico800.github.io/iori-unchi-buriburi/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>うんちブリブリゲーム</strong>ブリブリッ！「ハロー！」「ギャー！」ジャーーー</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../kakijun-densha/">
+            <img class="icon" src="https://glico800.github.io/iori-kakijun-densha/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>書き順でんしゃ</strong>指で書くと、線路ができて でんしゃが走る！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../tsukurou-terrarium/">
+            <img class="icon" src="https://glico800.github.io/iori-tsukurou-terrarium/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>作ろうテラリウム！</strong>世界の工事道具で、テラリウムを作ってかざろう！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../kokki-quiz/">
+            <img class="icon" src="https://glico800.github.io/iori-kokki-quiz/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>国旗クイズ</strong>197の国旗を、ぜんぶ集めよう！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../lift-de-hakobou/">
+            <img class="icon" src="https://glico800.github.io/iori-lift-de-hakobou/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>リフトで運ぼう</strong>人も荷物も乗せて、滝池までのぼれ！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../umi-kokki-puzzle/">
+            <img class="icon" src="https://glico800.github.io/iori-umi-kokki-puzzle/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>海と国旗のパズルの世界を旅しよう！</strong>潜水艦で世界一周！ 海の生き物と国旗のパズル</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../okome-bakudan/">
+            <img class="icon" src="https://glico800.github.io/iori-okome-bakudan/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>お米爆弾ゲーム</strong>お米を炊いて「うまい！」、爆弾で壁をドカン！</span>
+          </a>
+        </li>
+        <li>
+          <a class="other" href="../obake-kakurenbo/">
+            <img class="icon" src="https://glico800.github.io/iori-obake-kakurenbo/icon.png" alt="" width="72" height="72" loading="lazy">
+            <span><strong>お化けから隠れよう！</strong>お化けだ！隠れろ！ 見つかると「ハロー！」</span>
+          </a>
+        </li>
+      </ul>
+      <p class="all"><a href="../">ぜんぶのゲームを見る</a></p>
+    </section>
+  </main>
+
+  <script src="../share.js"></script>
+</body>
+</html>
