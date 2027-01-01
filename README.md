@@ -10,7 +10,7 @@ https://glico800.github.io/iori-games/
 
 1. `iori-xxx` リポジトリにゲームを置いて、GitHub Pages で公開する（`icon.png` 512×512 と `ogp.png` 1200×630 も一緒に置く）。新しいゲームの `index.html` にも `<meta name="robots" content="noindex">` を入れる（検索に出にくくするため）
 2. `images/xxx/` に、スクリーンショットを `1.jpg`〜`4.jpg`（780×1440）で置く
-3. `apps.js` の `window.APPS` に1件追加する（`slug` は `xxx`）
+3. `apps.js` の `window.APPS` に1件追加する（`slug` は `xxx`）。パソコン向けなら `pc: true`、クロードが考えたゲームなら `box: "claude"` も付ける（まとめページの「クロードゲームズ」の四角に入る）
 4. `node build.js` を実行する（詳細ページと「ほかのゲーム」がまとめて更新される）
 5. commit して push する
 

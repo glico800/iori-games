@@ -1,6 +1,8 @@
 (() => {
   const apps = window.APPS || [];
   const list = document.getElementById("app-list");
+  const claudeBox = document.getElementById("claude-box"); // 「クロードゲームズ」の四角
+  const claudeList = document.getElementById("claude-list");
   const input = document.getElementById("search");
   const count = document.getElementById("count");
   const empty = document.getElementById("empty");
@@ -57,19 +59,23 @@
     body.appendChild(actions);
     li.appendChild(body);
 
-    list.appendChild(li);
-    return { li, key: app.name.toLowerCase() };
+    const inBox = app.box === "claude";
+    (inBox ? claudeList : list).appendChild(li);
+    return { li, inBox, key: app.name.toLowerCase() };
   });
 
   const filter = () => {
     const q = input.value.trim().toLowerCase();
     let shown = 0;
-    cards.forEach(({ li, key }) => {
+    let shownInBox = 0;
+    cards.forEach(({ li, inBox, key }) => {
       const hit = !q || key.includes(q);
       li.hidden = !hit;
       if (hit) shown++;
+      if (hit && inBox) shownInBox++;
     });
     count.textContent = q ? `${shown} / ${cards.length} こ` : `${cards.length} こ`;
+    claudeBox.hidden = shownInBox === 0;
     empty.hidden = shown !== 0;
   };
 

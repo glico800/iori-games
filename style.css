@@ -146,6 +146,31 @@ main {
   color: var(--muted);
 }
 
+/* ---- クロードゲームズの四角 ---- */
+.claude-box {
+  margin-top: 40px;
+  padding: 24px 20px 20px;
+  border: 3px solid var(--accent);
+  border-radius: 20px;
+  background: #ffe9c9;
+}
+
+.claude-box[hidden] {
+  display: none;
+}
+
+.claude-title {
+  margin: 0;
+  font: 400 1.6rem / 1.3 var(--pop);
+  text-align: center;
+}
+
+.claude-lead {
+  margin: 4px 0 20px;
+  color: #6a5860;
+  text-align: center;
+}
+
 .empty {
   text-align: center;
   color: var(--muted);
@@ -398,6 +423,10 @@ button:focus-visible,
 @media (max-width: 600px) {
   .others {
     grid-template-columns: 1fr;
+  }
+
+  .claude-box {
+    padding: 20px 12px 12px;
   }
 
   .app-head {
